@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Close Call">
+  <title>Close Call</title>
+  <!-- App icon: a hotspot ring closing round reports on a site plan, a change just outside. Light tile so it reads on light and dark. -->
+  <defs><clipPath id="t"><rect width="512" height="512" rx="112"/></clipPath></defs>
+  <g clip-path="url(#t)"><rect width="512" height="512" fill="#F5F6F3"/><g fill="none" stroke="#C9D1D8" stroke-width="7"><path d="M0 372H512M0 432H512"/><path d="M60 52H164V150H60Z M190 52H250V150H190Z"/><path d="M332 452V512M452 300V372"/></g>
+       <path d="M0 375H512V429H0Z" fill="#E6EAEC"/><path d="M20 402H70M110 402H160M200 402H250M290 402H340M380 402H430M470 402H512" stroke="#FFFFFF" stroke-width="6"/></g>
+  <circle cx="232" cy="270" r="148" fill="rgba(209,53,15,0.08)"/>
+  <circle cx="232" cy="270" r="148" fill="none" stroke="#D1350F" stroke-width="40"/>
+  <g fill="#2C3E50" stroke="#F5F6F3" stroke-width="11"><circle cx="196" cy="300" r="31"/><circle cx="252" cy="252" r="31"/><circle cx="182" cy="226" r="31"/><circle cx="276" cy="320" r="31"/></g>
+  <path d="M420 42L482 104L420 166L358 104Z" fill="#1868DB" stroke="#F5F6F3" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="4" y="4" width="504" height="504" rx="108" fill="none" stroke="rgba(9,30,66,0.10)" stroke-width="8"/>
+</svg>
