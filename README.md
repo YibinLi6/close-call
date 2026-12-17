@@ -22,7 +22,7 @@ You need a Jira Cloud site on which you are a site admin. Reporting from the por
 2. Choose your site and click **Install**. About 40 seconds later it says "Installation successful".
 3. In Jira, open **Apps** and choose **Close Call**. It is also in the sidebar of every space.
 
-Close Call runs on Atlassian's Forge platform and sends nothing outside Atlassian. Outside AI tools can read its answers only if an admin turns on Atlassian's MCP server for it, which is off by default. To look around before you set up your own site, load the sample yard, which is made up, from Close Call's first page, as the testing instructions describe. The judges' guide also says [why Close Call is installed with an installation link](JUDGES.md#why-an-installation-link).
+Close Call runs on Atlassian's Forge platform and sends nothing outside Atlassian. Outside AI tools can use it only if an admin turns on Atlassian's MCP server for it, which is off by default. To look around before you set up your own site, load the sample yard, which is made up, from Close Call's first page, as the testing instructions describe. The judges' guide also says [why Close Call is installed with an installation link](JUDGES.md#why-an-installation-link).
 
 ## Documents
 

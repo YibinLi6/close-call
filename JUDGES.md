@@ -77,11 +77,12 @@ In a blind test, AI writers wrote 40 made-up reports in five languages. Of the 2
 - Reports within 10 m and 30 minutes of each other count as one moment. Six reports sent at once at one spot make no ring.
 - The agent starts when a person, or an automation flow you set up, asks it. It saves only after a yes on Rovo's card, and Cancel writes nothing.
 - Rovo writes each answer afresh, so wording and order vary. The numbers come from Close Call. In our latest runs, chat answers took about 11 to 18 seconds, sessions on work items up to about 25 seconds, and saves about 10 to 15 seconds after confirming.
+- For a planned job the agent looks for earlier jobs like it by their titles, in English. A job written in another language still gets its place, its close calls and the hotspot there.
 - **Holding** is weak evidence on its own: on real crash data, four rings marked as fixed with nothing fixed all read Holding by day 60. A ring that forms again at a fixed spot is the clear signal.
 
 ## What it changes on your site, and how to remove it
 
-Close Call sends nothing outside Atlassian. Outside AI tools can read its answers only if an admin turns on Atlassian's MCP server for it, which is off by default.
+Close Call sends nothing outside Atlassian. Outside AI tools can use it only if an admin turns on Atlassian's MCP server for it, which is off by default.
 
 | What | When | How to remove |
 |---|---|---|

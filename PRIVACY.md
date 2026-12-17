@@ -6,7 +6,7 @@ This page describes what version 3.2 of the code does with data. "I" means the d
 
 ## In short
 
-- Close Call sends nothing outside Atlassian, and I run no servers. An outside AI tool can read its answers only if an admin turns on Atlassian's MCP server for the app, which is off by default.
+- Close Call sends nothing outside Atlassian, and I run no servers. An outside AI tool can use it only if an admin turns on Atlassian's MCP server for the app, which is off by default.
 - Close Call calls no AI service of its own. Its agent runs on Atlassian's Rovo.
 - Its own storage holds no people's account ids, e-mail addresses or report texts.
 - Reporters are told apart only by a salted hash, which is never stored.
