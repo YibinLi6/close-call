@@ -11,28 +11,36 @@ Close Call is a Forge app for Jira that puts close calls, or near misses, on a s
 ## Ten minutes
 
 1. **Install and load the sample.** As a site admin, open the [installation link](README.md#install) (it is on the Devpost page too), click **Get app**, choose your site and click **Install**. About 40 seconds later it says "Installation successful". Back in Jira, open **Apps** > **Close Call**, choose **Facilities** under **Space** (any service space will do) and click **Load the sample yard**, a made-up shipyard.
-   You see: in about 3 seconds, "203 close calls. Can you see the pattern?" and a counter up to 228 work items, the close calls and 25 changes. Go on; about 40 seconds later the counter is gone and a flag says "The sample yard is in Jira".
+
+   **You see:** in about 3 seconds, "203 close calls. Can you see the pattern?" and a counter up to 228 work items, the close calls and 25 changes. Go on; about 40 seconds later the counter is gone and a flag says "The sample yard is in Jira".
 
 2. **Click Put them on the map.**
-   You see: in about 5 seconds a ring forms at Crane Road corner and its story opens: "11 close calls in 12 days, all within 6 m." and "Before that: 2 in 88 days." Under **What changed here** stands a restack of containers: "7 m from the ring. Finished the day before the first report." That is a lead to check.
+
+   **You see:** in about 5 seconds a ring forms at Crane Road corner and its story opens: "11 close calls in 12 days, all within 6 m." and "Before that: 2 in 88 days." Under **What changed here** stands a restack of containers: "7 m from the ring. Finished the day before the first report." That is a lead to check.
 
 3. **Click How sure is this?**
-   You see: a short panel with one sentence, a histogram and "0 of 999 shuffles as strong." The sentence says that chance alone does this "at most about once in 1,000 checks". The rest is behind **The numbers**.
+
+   **You see:** a short panel with one sentence, a histogram and "0 of 999 shuffles as strong." The sentence says that chance alone does this "at most about once in 1,000 checks". The rest is behind **The numbers**.
 
 4. **Raise a work item in a software space.** Wait until the counter from step 1 is gone. Under **Raise a work item**, click **Choose another space** and pick a software space under "The agent starts by itself", on a demo site **Platform Development**. Leave "Give it to the Close Call agent" ticked and click **Raise a work item**.
-   You see: a flag with the new key, which stays until you close it. About 10 seconds later it adds "The Close Call agent is drafting a toolbox talk on it." and links the item.
+
+   **You see:** a flag with the new key, which stays until you close it. About 10 seconds later it adds "The Close Call agent is drafting a toolbox talk on it." and links the item.
 
 5. **Continue the agent's session.** Open the work item from the flag. The draft takes about half a minute; when the session under **Agent sessions** shows "Needs input", hover it and click **Continue**.
-   You see: "Close-call hotspot: Crane Road corner (11 in 12 days)" and, in Rovo chat, tomorrow's toolbox talk. It starts with what to check at the place, then what to tell the crew, and retells one report without quoting any. Answer "Yes, save it." In about 10 seconds Rovo shows a card with the whole talk: click **Confirm selected**. Less than 10 seconds later the talk is one comment on the work item, with headings.
+
+   **You see:** "Close-call hotspot: Crane Road corner (11 in 12 days)" and, in Rovo chat, tomorrow's toolbox talk. It starts with what to check at the place, then what to tell the crew, and retells one report without quoting any. Answer "Yes, save it." In about 10 seconds Rovo shows a card with the whole talk: click **Confirm selected**. Less than 10 seconds later the talk is one comment on the work item, with headings.
 
 6. **Give a planned job to Close Call.** Click **Create** in Jira's top bar and choose the same software space: type **Task**, summary "Stack empty pallets two high along Crane Road, next to the crossing", due date in two days. Under **Assignee**, which starts as **Automatic**, type "Close Call" and take the first match. Open the new task, wait about 20 seconds, then click **Continue** under **Agent sessions**.
-   You see: "I took the place from the words: Crane Road corner." It names what came after the last restack, a new spot 7 m away from the next day, with a short checklist and a day to look again. Answer "Yes, save it." and click **Confirm selected** on the card; about 15 seconds later there is one comment, the job is on the plan and a link leads to the last restack. Back on the map the job is listed under **Coming up**, with "Review saved" and the day.
+
+   **You see:** "I took the place from the words: Crane Road corner." It names what came after the last restack, a new spot 7 m away from the next day, with a short checklist and a day to look again. Answer "Yes, save it." and click **Confirm selected** on the card; about 15 seconds later there is one comment, the job is on the plan and a link leads to the last restack. Back on the map the job is listed under **Coming up**, with "Review saved" and the day.
 
 7. **Place the reports that have none.** In Close Call, click **← All spots** if a spot is open, then **Ask the Close Call agent** under "Needs a place". In 15 to 20 seconds it suggests places for six of the eight with the words that point there, and says why not for the other two. Answer "Yes, save them" and click **Confirm selected**. In about 10 seconds it says they are saved. Click back on the map, then click **Place 8 reports**.
-   You see: cards that read "The Close Call agent suggests", with the area outlined on the plan. **Yes, put it there** confirms one. Under the button: "Placed by area: listed, but not counted in rings. Tap the exact spot to count it."
+
+   **You see:** cards that read "The Close Call agent suggests", with the area outlined on the plan. **Yes, put it there** confirms one. Under the button: "Placed by area: listed, but not counted in rings. Tap the exact spot to count it."
 
 8. **Look at a fix.** Click **Stop for now**, then **Paint Hall steps** under "Being watched".
-   You see: its 30-day check, **Holding**, and "1 report here in 30 days since the fix." The bars read 0.02 close calls a day before the burst, 1 during it and 0.03 since the fix. Holding means the burst has not come back; a burst often calms down by itself, so it does not prove the fix worked.
+
+   **You see:** its 30-day check, **Holding**, and "1 report here in 30 days since the fix." The bars read 0.02 close calls a day before the burst, 1 during it and 0.03 since the fix. Holding means the burst has not come back; a burst often calms down by itself, so it does not prove the fix worked.
 
 ## If something is different
 
