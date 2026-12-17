@@ -1,0 +1,1 @@
+function e(e){return e.raiseSpace??e.reports?.space??e.changeSpaces[0]??null}function t(e,t){return!!t&&t.id!==e.reports?.space.id}export{e as n,t};
