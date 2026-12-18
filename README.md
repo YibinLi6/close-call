@@ -9,10 +9,15 @@ Close Call is an app for Jira and Jira Service Management, built on Forge. It is
 - **Look.** Changes logged nearby just before are listed as leads, never as causes.
 - **Act.** Raise the spot as a work item, and Close Call's Rovo agent drafts tomorrow's toolbox talk. Give the agent a planned job, and it says what happened after the last one like it.
 - **Check.** 30, 60 and 90 days after a fix, Close Call looks at the spot again.
+- **Automate.** A Jira Automation flow can call Close Call's agent too, with the step **Use agent**. Three flows ran on a test site: a toolbox talk for each new hotspot, a look before each planned change and a monthly summary by e-mail.
 
 ![Close Call's map of the sample yard: a ring around the close calls at Crane Road corner, a line to the container restack 7 m away, and the spot's story on the right](images/01-ring-and-lead.png)
 
 *Eleven close calls in twelve days within 6 m, and the change that came the day before.*
+
+## Preview in the browser
+
+No Jira site at hand? The [browser preview](https://yibinli6.github.io/close-call/) needs no install. It runs Close Call's front end in your browser with made-up sample data. It is only a preview: the real app runs in Jira.
 
 ## Install
 
