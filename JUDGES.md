@@ -8,7 +8,7 @@ No Jira site at hand? The [browser preview](https://yibinli6.github.io/close-cal
 
 - A Codegeist demo site has it all: Rovo, Jira Service Management, the service space Facilities and software spaces such as Platform Development.
 - Elsewhere: a Jira Cloud site with Rovo, Jira Service Management and a software space, where you install as a site admin.
-- No Rovo: untick the agent's box in step 4 and skip steps 5 to 7.
+- No **Ask Rovo** in Jira's top bar means Rovo is off: untick the agent's box in step 4 and skip steps 5 to 7.
 
 ## Ten minutes
 
@@ -50,6 +50,7 @@ No Jira site at hand? The [browser preview](https://yibinli6.github.io/close-cal
 
 | If | Do this |
 |---|---|
+| In step 1 the install dialog says "App already installed on this site", or Close Call opens on a yard that is already loaded | Someone used Close Call on this site before you. To start afresh, click ••• (top right) > **Remove the sample yard** and confirm. Jira deletes the 228 work items in about two minutes, and the ring's work item and the place suggestions go with them. Then click **Load the sample yard** and go on with step 2. |
 | In step 4 the agent's box is missing, because the work item goes to a service space | Raise it, open it, click **Agents** next to the status and choose Close Call. |
 | After step 4, Rovo chat opens by itself with a draft of the talk | The agent could not be given the work item in that space. Carry on in that chat: answer "Yes, save it." and confirm the card, as in step 5. |
 | After step 6, the answer says "Not linked to", a key, and "the card named no link" | Rovo left the link off its card, and Close Call saves only what the card showed. Say "link it to" and that key, then confirm the second card: "The review is already on" the task, "Linked to" the restack. |
