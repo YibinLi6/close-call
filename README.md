@@ -5,6 +5,7 @@ Find the spot before it finds someone.
 Close Call is an app for Jira and Jira Service Management, built on Forge. It is for safety managers on yards, plants and warehouses, and for the workers who report close calls (near misses).
 
 - **Report.** Workers pin a close call on the site plan: on the portal form from a phone, by scanning a poster on the wall, or with **Report a close call** in Jira. Every report is a Jira work item, triaged as usual.
+- **Serious ones.** The form asks whether someone could have been badly hurt. Those reports are marked on the map, and Jira's search finds them with `closeCallSerious = "yes"`. If someone should be told at once, put that search in a queue or a rule of your own. The scan counts every report alike.
 - **Find.** The map marks the spot where close calls suddenly bunch up, not just the busiest one. A gate with many reports at a steady pace gets no ring.
 - **Look.** Changes logged nearby just before are listed as leads, never as causes.
 - **Act.** Raise the spot as a work item, and Close Call's Rovo agent drafts tomorrow's toolbox talk. Give the agent a planned job, and it says what happened after the last one like it.
