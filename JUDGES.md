@@ -12,6 +12,8 @@ No Jira site at hand? The [browser preview](https://yibinli6.github.io/close-cal
 
 ## Ten minutes
 
+Short on time? Steps 1 to 5 are the core: the finding, then the agent at work.
+
 1. **Install and load the sample.** As a site admin, open the [installation link](README.md#install) (it is on the Devpost page too), click **Get app**, choose your site and click **Install**. About 40 seconds later it says "Installation successful". Back in Jira, open **Apps** > **Close Call**, choose **Facilities** under **Space** (any service space will do) and click **Load the sample yard**, a made-up shipyard.
 
    **You see:** in about 3 seconds, "203 close calls. Can you see the pattern?" and a counter up to 228 work items, the close calls and 25 changes. Go on; about 40 seconds later the counter is gone and a flag says "The sample yard is in Jira".
